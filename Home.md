@@ -2,6 +2,12 @@
 
 lokalt:  E & L:\Users\**\Documents\db\baza_dannyh_g-a-i_g-i-b-d-d\baza_dannyh_g-a-i_g-i-b-d-d
 
+https://stackoverflow.com/questions/51866866/error-resolving-touchpoint-action
+
+https://eclipsesource.com/blogs/2013/05/23/custom-touchpoints-in-p2/
+
+[org.eclipse.equinox.internal.p2.touchpoint.eclipse.actions](https://www.google.com/search?q=org.eclipse.equinox.internal.p2.touchpoint.eclipse.actions&oq=org.eclipse.equinox.internal.p2.touchpoint.eclipse.actions&aqs=chrome..69i57.2137j0j4&sourceid=chrome&ie=UTF-8)
+
 com.ianbull.p2.touchpoint.example
 =================================
 
